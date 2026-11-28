@@ -42,7 +42,7 @@ importers:
         version: 0.29.0
       '@scalar/openapi-types':
         specifier: ^0.9.3
-        version: 0.9.3
+        version: 0.9.10
       '@types/node':
         specifier: ^24.12.0
         version: 24.19.4
@@ -887,8 +887,8 @@ packages:
     resolution: {integrity: sha512-RVPVidIG5ohEUqPdB70kabhvAP1wq54iWwwdD9TKfJC73OSGUW2+7sHPFEwAD2MIwX9iDMOtxlSIHIk8Lidwdw==}
     engines: {node: '>=22'}
 
-  '@scalar/openapi-types@0.9.3':
-    resolution: {integrity: sha512-34qglt5jSo55iZfH9i7EhjQCdE0Po2xZeh8wytQKolSnXrxsYMSyFDJEBxz1Gaew4on9N3XIWsd0QpwKVA5CSA==}
+  '@scalar/openapi-types@0.9.10':
+    resolution: {integrity: sha512-rQVlvSLXvP3ljCY7BqKeJ07EjqtzJyaj1OTMVRVRBftmNmxupmmx1xNTnuLnaJIfGnrNEFLW7kyJofzH43wUPg==}
     engines: {node: '>=22'}
 
   '@scalar/openapi-types@0.9.5':
@@ -2662,7 +2662,7 @@ snapshots:
       '@scalar/types': 0.18.3
       yaml: 2.9.1
 
-  '@scalar/openapi-types@0.9.3': {}
+  '@scalar/openapi-types@0.9.10': {}
 
   '@scalar/openapi-types@0.9.5': {}
 
